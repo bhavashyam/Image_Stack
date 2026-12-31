@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ImageShare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ImageShare</h1>
+        <button onclick="showPost()">+ Post Image</button>
+    </header>
+
+    <!-- Main page -->
+    <div id="main">
+
+        <h2>All Images</h2>
+
+        <div id="gallery"></div>
+
+    </div>
+
+    <!-- Post image form -->
+    <div id="post" style="display: none;">
+
+        <h2>Post Your Image</h2>
+
+        <form id="postForm">
+
+            <input type="file" id="image" accept="image/*" required>
+
+            <br><br>
+
+            <textarea id="caption" placeholder="Write a caption..." required></textarea>
+
+            <br><br>
+
+            <button type="submit">Upload Image</button>
+            <button type="button" onclick="showMain()">Cancel</button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
