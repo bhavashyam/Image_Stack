@@ -56,9 +56,7 @@ document.getElementById("postForm").addEventListener("submit", async function(ev
         body: formData
     }); // here fetch has 2 arguements, 1st to which url , 2nd what data and type of http  method
 
-    const data = await response.json();
-
-    alert(data.msg);
+    alert("Posted successfully");
 
     document.getElementById("postForm").reset(); // postform is goes to initial state
 
