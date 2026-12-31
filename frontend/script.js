@@ -1,4 +1,6 @@
-const url = "http://localhost:4002";
+//const url = "http://localhost:4002";
+// for deploy we use url
+const url=process.env.url
 
 // Show post form
 function showPost() {
