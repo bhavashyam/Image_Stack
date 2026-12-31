@@ -1,6 +1,16 @@
+const path = require('path');
+// Serve frontend files
+app.use(express.static(path.join(__dirname, 'frontend')));
+
+// Display index.html at the root URL
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'frontend', 'index.html'));
+});
+
+//server creation 
 const express=require('express')
 const app=express()
-//server creation done
+
 //data base creation
 const mongoose=require('mongoose')
 const uploadFile=require('./storage_service')
